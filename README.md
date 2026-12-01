@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hey, I'm a Developer 👋
 
-<!--
-**darshan-bhattarai1/darshan-bhattarai1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Developer passionate about building things for the web.
+🌱 Currently learning, exploring, and growing through real-world projects.
+  Interested in full-stack development, problem-solving, and technology.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+**Frontend**
+
+- HTML
+- CSS
+- JavaScript
+- React
+
+**Backend**
+
+- Node.js
+- Express.js
+
+**Database**
+
+- MongoDB
+
+**Tools**
+
+- Git & GitHub
+- VS Code
+
+---
+
+### Currently Learning
+
+- Writing better, maintainable code
+- Real-world software development workflows
+
+---
+
+### GitHub
+
+darshan-bhattarai-1
+
+
+
+
+
+---
+
+*Building. Learning. Improving.*
