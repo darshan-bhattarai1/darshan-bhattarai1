@@ -1,4 +1,4 @@
-# Hey, I'm a Developer 👋
+# Hey, I'm a Developer
 
 💻 Developer passionate about building things for the web.
 🌱 Currently learning, exploring, and growing through real-world projects.
