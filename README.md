@@ -1,140 +1,104 @@
-
-<h1 align="center">Hi 👋, I'm Darshan Bhattarai</h1>
-
-<h3 align="center">🚀 Full Stack Developer | BESE Student | MERN Stack Developer</h3>
-
+<!-- HEADER -->
 <p align="center">
-  Building modern, responsive, and practical web applications with JavaScript, React, Node.js, Express, and MongoDB.
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:00c6ff&height=260&section=header&text=Darshan%20Bhattarai&fontSize=62&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%C2%B7%20MERN%20%C2%B7%20Pokhara%2C%20Nepal&descSize=20&descAlignY=60&descColor=cfefff" alt="Darshan Bhattarai" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Developer;BESE+Student+at+GCES;Building+and+Learning+Every+Day;Turning+Ideas+into+Web+Applications" alt="Typing SVG" />
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00C6FF&center=true&vCenter=true&width=720&height=50&lines=I+build+web+apps+people+actually+use;React+%2B+Node+%2B+MongoDB%2C+end+to+end;Restaurant+SaaS%2C+e-commerce%2C+business+sites;Available+for+freelance+projects" alt="Typing animation" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=darshan-bhattarai1&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-red" />
-  <img src="https://img.shields.io/badge/Status-BESE%20Student-green" />
+  <a href="https://darshanbhattarai.com.np"><img src="https://img.shields.io/badge/Portfolio-darshanbhattarai.com.np-00c6ff?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0f0c29" /></a>
+  <a href="https://www.linkedin.com/in/darshan-bhattarai-193016411"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f0c29" /></a>
+  <img src="https://img.shields.io/badge/Freelance-Open%20for%20work-22c55e?style=for-the-badge&labelColor=0f0c29" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=darshan-bhattarai1&label=Profile%20views&color=00c6ff&style=flat-square" />
 </p>
 
 ---
 
-<!-- Snake Animation -->
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+## About
 
-## 👨‍💻 About Me
+```js
+const darshan = {
+  role: "Full Stack Developer",
+  education: "BE Software Engineering, Gandaki College of Engineering and Science",
+  location: "Pokhara, Nepal",
+  stack: ["React", "Node.js", "Express", "MongoDB", "Tailwind"],
+  currentlyBuilding: "ShopBill, a restaurant management SaaS",
+  lookingFor: "Freelance projects",
+  funFact: "I started in sales, so I build what customers really ask for",
+};
+```
 
-- 🎓 BESE student at **Gandaki College of Engineering and Science (GCES)**, Pokhara University.
-- 💻 Focused on **Full Stack Development**, especially the MERN stack.
-- 🌱 Learning by building real-world projects and improving my development skills.
-- 🤖 Interested in AI-assisted development and prompt engineering.
-- 📍 Based in **Pokhara, Nepal**.
-- 🎯 Working towards becoming a strong Full Stack Developer.
+I sold restaurant and POS software before I wrote production code, so I know what business owners need from a tool and how they use it day to day. That is what I put into every app I build.
 
-## 🚀 What I'm Building
+---
 
-- **TaskFlow** — Full-stack task management application.
-- **NK Gupta Stores** — Full-stack inventory and e-commerce application.
-- **Portfolio Website** — Personal developer portfolio.
-- **Web Smoke** — Web development projects and services.
-- Exploring new ideas and building practical web applications.
+## Tech Stack
 
-## 🧰 Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,nodejs,express,mongodb,git,github,postman,vercel,java,c&perline=8&theme=dark" />
+</p>
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+---
 
-### Backend & Database
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat-square&logo=mongoose&logoColor=white)
+## 3D Contribution Graph
 
-### Tools & Other Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+</p>
 
-## 🛠️ Projects
+---
 
-| Project | Description | Link |
+## Featured Work
+
+| Project | What it is | Live |
 |---|---|---|
-| **NK Gupta Stores** | Full-stack store and inventory management application. | [Live Demo](https://nk-gupta-stores.vercel.app/) |
-| **Nawajiwan Vet** | Veterinary clinic website. | [Live Demo](https://nawajiwan-vet.vercel.app/) |
-| **Zylex Shop** | E-commerce project. | [Live Demo](https://zylex-shop.vercel.app/login) |
-| **Web Smoke** | Web development project. | [Live Demo](https://websmoke.vercel.app/) |
-| **Pokhara Adventure** | Tourism-focused web project. | [Live Demo](https://pokhara-adventure.vercel.app/) |
+| **ShopBill** | Restaurant management SaaS (in development) | In progress |
+| **NK Gupta Stores** | Full-stack store and inventory management app | [![Demo](https://img.shields.io/badge/Open-00c6ff?style=flat-square&labelColor=0f0c29)](https://nk-gupta-stores.vercel.app/) |
+| **Zylex Shop** | E-commerce storefront with auth | [![Demo](https://img.shields.io/badge/Open-00c6ff?style=flat-square&labelColor=0f0c29)](https://zylex-shop.vercel.app/login) |
+| **Nawajiwan Vet** | Website for a veterinary and pet clinic | [![Demo](https://img.shields.io/badge/Open-00c6ff?style=flat-square&labelColor=0f0c29)](https://nawajiwan-vet.vercel.app/) |
+| **Web Smoke** | Web development services site | [![Demo](https://img.shields.io/badge/Open-00c6ff?style=flat-square&labelColor=0f0c29)](https://websmoke.vercel.app/) |
+| **Pokhara Adventure** | Tourism-focused web project | [![Demo](https://img.shields.io/badge/Open-00c6ff?style=flat-square&labelColor=0f0c29)](https://pokhara-adventure.vercel.app/) |
 
-## 💼 Experience
+---
 
-- **BlackTech — Sales Specialist:** Product demonstrations, client support, and reporting issues to developers.
-- **RestroX — CRM & Sales Executive:** Restaurant software sales, customer support, and product guidance.
-- **Paisa Experience — POS Software Sales:** Around seven months of experience.
-- **CodeWithKeen — Full Stack Development:** Practical full-stack development experience.
+## Experience
 
-## 📚 Currently Learning
+- **CodeWithKeen**: Full Stack Developer
+- **BlackTech / RestroX**: Sales Specialist, CRM & Sales Executive (demos, client support, reporting issues to developers)
+- **Paisa Experience**: POS software sales (about 7 months)
 
-- JavaScript and React development.
-- Node.js and Express backend development.
-- MongoDB and database management.
-- Authentication and authorization.
-- Java and Object-Oriented Programming.
-- Deployment and real-world application development.
+---
 
-## 🤝 Connect With Me
+## GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/darshan-bhattarai1">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/darshan-bhattarai-193016411">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=darshan-bhattarai1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0f0c29" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshan-bhattarai1&theme=tokyonight&hide_border=true&layout=compact&bg_color=0f0c29" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=darshan-bhattarai1&theme=tokyonight&hide_border=true&background=0f0c29" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=darshan-bhattarai1&theme=tokyo-night&hide_border=true&area=true&bg_color=0f0c29&color=00c6ff&line=7b2ff7&point=ffffff" width="100%" />
 </p>
 
 ---
 
+## The Snake
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer" alt="Wave Footer" />
+  <img src="https://raw.githubusercontent.com/darshan-bhattarai1/darshan-bhattarai1/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 </p>
 
 <p align="center">
-  <i>💡 "Keep building, keep learning, and turn every idea into experience." 💡</i>
-</p>
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=darshan-bhattarai1&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <br/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=darshan-bhattarai1&theme=tokyonight&hide_border=false" alt="GitHub streak" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshan-bhattarai1&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top languages" />
-</p>
-
-### 🔝 Top Contributed Repository
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=darshan-bhattarai1&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top contributed repositories" />
-</p>
-
-### ✍️ Random Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random developer quote" />
-</p>
-
-<p align="center">
-  <a href="https://visitcount.itsvg.in">
-    <img src="https://visitcount.itsvg.in/api?id=darshan-bhattarai1&icon=5&color=0" alt="Profile visit counter" />
-  </a>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:302b63,100:0f0c29&height=120&section=footer&animation=twinkling" />
 </p>
